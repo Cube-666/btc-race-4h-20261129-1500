@@ -15,7 +15,7 @@ The dev window is a slow, choppy market: BTC drifts only +104 bps over 24 hours 
 
 Both layers are tracked independently from the order fills, so a partial sell of one layer never confuses the other. A partial sell is only sent when it is worth at least $100 at the latest close (or empties the whole position), per the harness rules. All decisions are integer (bigint) basis-point arithmetic over the close history — no wall clock, no network, no randomness, fully deterministic.
 
-**Local grade on the frozen 24h dev window (1,440 bars): net PnL +$3.98, 166 trades, minimum 4h block 21 trades, max drawdown 1.29%.**
+**Local grade on the frozen 24h dev window (1,440 bars): net PnL +$2.603848, 162 trades, minimum 4h block 21 trades, max drawdown 1.36%.**
 
 ## Run it
 

@@ -26,7 +26,7 @@
 // no network, no randomness, fully deterministic.
 //
 // Backtested on the frozen 24h dev window (1,440 bars):
-//   net PnL +$3.98 | 166 trades | min 4h block 21 trades | max DD 1.29%
+//   net PnL +$2.603848 | 162 trades | min 4h block 21 trades | max DD 1.36%
 
 import { runBars } from './vendor/makefun-bars.ts';
 import type { BarsState, Batch, Fill, OrderInput } from './vendor/makefun-bars.ts';
